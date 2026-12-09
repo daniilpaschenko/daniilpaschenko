@@ -26,7 +26,7 @@ Git • GitHub Actions • Подпись Android-приложений • Па�
 REST API • WebSockets • Push-уведомления
 
 ### 🤖 Android
-**Kotlin (базовые знания):** Основы Kotlin • Coroutines
+**Kotlin:** Coroutines/Flow • Jetpack Compose • Room • Hilt • JUnit • Mockito
   
 <h2>🚀 Проекты</h2>
 
