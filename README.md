@@ -26,7 +26,7 @@ Git • GitHub Actions • Android App Signing • Repository Pattern • SOLID 
 REST API • WebSockets • Push Notifications
 
 ### 🤖 Android
-**Kotlin (Basic Knowledge):** Kotlin Fundamentals • Coroutines
+**Kotlin:** Coroutines/Flow, Jetpack Compose, Room, Hilt, JUnit, Mockito
 
 
 <h2>🚀 Projects</h2>
